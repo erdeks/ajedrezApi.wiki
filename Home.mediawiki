@@ -3,9 +3,9 @@
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | name
 | string
@@ -21,9 +21,9 @@
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | Nothing
 | Nothing
@@ -36,9 +36,9 @@
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | email
 | string
@@ -50,9 +50,9 @@
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | email
 | string
@@ -69,9 +69,9 @@
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | nothing
 | nothing
@@ -79,9 +79,9 @@
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | Lista
 | json
@@ -94,9 +94,9 @@
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | token
 | string
@@ -112,9 +112,9 @@
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | Texto
 | string
@@ -127,7 +127,7 @@
 |-
 !colspan="3"| REQUEST (entrada ''plain text'')
 |-
-! Paràmetre
+! Parametro
 ! Valor
 ! Comentari
 |-
@@ -145,12 +145,12 @@
 |-
 !colspan="3"| RESPONSE (JSON)
 |-
-! Paràmetre
+! Parametro
 ! Valor
-! Comentari
+! Comentario
 |-
 | texto
 | string
-| Devuelve un mensaje sobre la validez del movimiento
+| Devuelve un mensaje sobre la validez del movimiento partiendo de la posicion 1-5.
 |-
 |}
