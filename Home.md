@@ -1,3 +1,4 @@
+# 1.-Registro
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://ajedrezapi.tk/api/registro/{name}/{email}/{password}
 |-
@@ -31,6 +32,7 @@
 |-
 |}
 
+# 2.-Login
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://ajedrezapi.tk/api/login/{email}/{password}
 |-
@@ -64,6 +66,7 @@
 |-
 |}
 
+# 3.-Ver Partidas
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://ajedrezapi.tk/api/partidas
 |-
@@ -89,6 +92,7 @@
 |-
 |}
 
+# 4.-Entrar a partida
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://ajedrezapi.tk/api/addPartida/{token}/{email}/{idPartida}
 |-
@@ -122,6 +126,7 @@
 |-
 |}
 
+# 5.-Movimiento del rey
 {| border="1" class="wikitable" style="border-collapse:collapse;"
 !colspan="3"| GET &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; http://ajedrezapi.tk/api/movRey/{idPartida}/{fila}/{col}
 |-
